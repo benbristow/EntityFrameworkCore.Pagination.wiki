@@ -1,3 +1,7 @@
+Bootstrap 5
+
+## Component
+
 ```csharp
 @model BenBristow.EntityFrameworkCore.Pagination.Models.PaginationResult
 @if (Model.PageCount > 1)
@@ -69,6 +73,8 @@
     </nav>
 }
 ```
+
+## Usage
 
 ```csharp
 <partial name="Components/_PaginationControl" model="@Model.Results"/>
